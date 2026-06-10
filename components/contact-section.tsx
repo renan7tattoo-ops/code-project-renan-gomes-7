@@ -60,7 +60,7 @@ export function ContactSection() {
   const channels = [
     {
       label: 'WhatsApp',
-      value: '+351 962 423 025',
+      value: '+55 64 9 8161 9687',
       href: WHATSAPP_URL,
       Icon: WhatsAppIcon,
     },
