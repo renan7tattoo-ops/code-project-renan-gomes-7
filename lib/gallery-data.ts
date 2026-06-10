@@ -1667,7 +1667,7 @@ export const artworks: Artwork[] = [
 
 
 
-export const WHATSAPP_NUMBER = '351962423025'
+export const WHATSAPP_NUMBER = '5564981619687'
 
 
 
